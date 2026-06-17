@@ -1,4 +1,4 @@
-import { Image, SafeAreaView, Text, TouchableOpacity, View } from "react-native"
+import { Image, Text, TouchableOpacity, View } from "react-native"
 import { Input } from "../../components/input"
 import { styles } from "./style"
 import { useNavigation } from "@react-navigation/native"

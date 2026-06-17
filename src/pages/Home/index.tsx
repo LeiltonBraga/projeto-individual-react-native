@@ -20,8 +20,8 @@ export const Home = () => {
                         <View style={styles.header}>
                             <Image source={require('../../assets/LogoCrunchyroll(1).png')} style={styles.logo} resizeMode="contain"/>
                             <View style={styles.iconsHeader}>
-                                <MaterialIcons name='cast' size={25} color='white' style={styles.icons}/>
-                                <Icon name='search-outline' size={25} color='white' style={styles.icons} />
+                                <MaterialIcons name='cast' size={25} color='#fff' style={styles.icons}/>
+                                <Icon name='search-outline' size={25} color='#fff' style={styles.icons} />
                             </View>
                         </View>
 

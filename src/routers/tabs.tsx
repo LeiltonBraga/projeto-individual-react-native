@@ -15,7 +15,7 @@ export const TabsRouters = () => {
             headerShown: false,
             tabBarStyle:{
             backgroundColor: '#24252a',
-            height:90,
+            height:80,
             borderTopColor: 'transparent'
             }
         }}>
@@ -26,8 +26,8 @@ export const TabsRouters = () => {
                 title:'',
                 tabBarIcon: ({focused}) => (
                     <View style={styles.cardTabs}>
-                        <Icon name='home-outline' size={25} color= {focused ? '#F47521' : 'gray'} />
-                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : 'gray'}]}>Início</Text>
+                        <Icon name='home-outline' size={23} color= {focused ? '#F47521' : '#fff'} />
+                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : '#fff'}]}>Início</Text>
                     </View>
                 )
                 }}/>
@@ -39,8 +39,8 @@ export const TabsRouters = () => {
                 title:'',
                 tabBarIcon: ({focused}) => (
                     <View style={styles.cardTabs}>
-                        <Icon name='bookmark-outline' size={25} color= {focused ? '#F47521' : 'gray'} />
-                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : 'gray'}]}>Minhas Listas</Text>
+                        <Icon name='bookmark-outline' size={23} color= {focused ? '#F47521' : '#fff'} />
+                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : '#fff'}]}>Minhas Listas</Text>
                     </View>
                 )
                 }}/>
@@ -52,8 +52,8 @@ export const TabsRouters = () => {
                 title:'',
                 tabBarIcon: ({focused}) => (
                     <View style={styles.cardTabs}>
-                        <Icon name='grid-outline' size={25} color= {focused ? '#F47521' : 'gray'} />
-                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : 'gray'}]}>Explorar</Text>
+                        <Icon name='grid-outline' size={23} color= {focused ? '#F47521' : '#fff'} />
+                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : '#fff'}]}>Explorar</Text>
                     </View>
                 )
                 }}/>
@@ -65,8 +65,8 @@ export const TabsRouters = () => {
                 title:'',
                 tabBarIcon: ({focused}) => (
                     <View style={styles.cardTabs}>
-                        <Icon name='sparkles-outline' size={25} color= {focused ? '#F47521' : 'gray'} />
-                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : 'gray'}]}>Simulcats</Text>
+                        <Icon name='sparkles-outline' size={23} color= {focused ? '#F47521' : '#fff'} />
+                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : '#fff'}]}>Simulcats</Text>
                     </View>
                 )
                 }}/>
@@ -78,8 +78,8 @@ export const TabsRouters = () => {
                 title:'',
                 tabBarIcon: ({focused}) => (
                     <View style={styles.cardTabs}>
-                        <Icon name='person-circle-outline' size={25} color= {focused ? '#F47521' : 'gray'} />
-                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : 'gray'}]}>Conta</Text>
+                        <Icon name='person-circle-outline' size={23} color= {focused ? '#F47521' : '#fff'} />
+                        <Text style={[styles.textoTabs, {color: focused ? '#F47521' : '#fff'}]}>Conta</Text>
                     </View>
                 )
                 }}/>
